@@ -85,8 +85,8 @@ Un solo espacio cambia por completo la huella (**efecto avalancha**): `b7324cc3�
 
 ### 2.3 Verificación del lote «recibido»
 
-> [!IMPORTANT]
-> **Justificación:** no tengo compañero/a asignado para esta práctica, así que no he podido intercambiar los ficheros. Para seguir el procedimiento lo más fielmente posible, he simulado la recepción: he copiado mi propio lote (los tres `.txt` y `firmas.sha256`) en `~/a251-recibidos` y lo he auditado como si viniera de otra persona, con los mismos comandos que se usarían con el lote de un compañero/a.
+> [!NOTE]
+> No tengo compañero/a, así que he tenido que simular el intercambio.
 
 Simulación del envío (copia del lote a la carpeta de recepción):
 
